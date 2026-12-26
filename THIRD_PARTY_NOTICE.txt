@@ -1,0 +1,34 @@
+MIT License
+
+Copyright (c) 2026 Freefall contributors (original work, https://github.com/walidboulanouar/freefall)
+Copyright (c) 2026 Open Skydive contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+ADDITIONAL COMPONENTS (Jarvis 1.2)
+- Open Skydive (MIT, notice above): the engine that sees the screen and uses the mouse and keyboard.
+- God's Eye View by Bilawal Sidhu (MIT): the live globe. It is installed separately by SETUP_GODS_EYE.ps1. Some of its
+  data sources allow non-commercial use only; see DATA_SOURCES.md in its folder.
+- MediaPipe Tasks Vision 0.10.21 and Hand Landmarker model by Google (Apache-2.0): reads the hand position, in the Jarvis window, on this computer.
+- Kokoro-82M voice model by hexgrad (Apache-2.0) and kokoro-onnx (MIT): the Deep voice, a mix of stock British voices.
+- phonemizer (GPL-3.0) and eSpeak NG (GPL-3.0): turn words into sounds for the Deep voice.
+- ONNX Runtime (MIT). faster-whisper, CTranslate2 and Whisper models (MIT). Cabin typeface (SIL OFL 1.1).
+- pystray (LGPL-3.0), cryptography (Apache-2.0 / BSD).
+Not affiliated with Marvel or Disney. No actor's voice, picture or film material is used.

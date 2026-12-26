@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jarvis Console</title><link rel="stylesheet" href="jarvis.css"></head>
+<body>
+<div id="grid"></div>
+<iframe id="globe" title="Globe" hidden allow="fullscreen"></iframe>
+<canvas id="core" aria-hidden="true"></canvas>
+<header><div><h1 id="hello">Good evening, sir</h1><p id="date"></p></div><div class="r"><h1 id="clock"></h1><p id="sky"></p></div></header>
+<aside id="left">
+  <section class="p"><h2>This laptop</h2><div class="row"><span>Battery</span><b id="bat"></b></div><div class="bar"><i id="batb"></i></div><div class="row"><span>Memory in use</span><b id="mem"></b></div><div class="bar"><i id="memb"></i></div>
+  <div class="row"><span>Brain</span><button id="brain" title="Change the brain"></button></div><div class="row"><span>Voice</span><b id="vname"></b></div></section>
+  <section class="p"><h2>Today</h2><ul id="desk"></ul></section>
+  <section class="p"><h2>Tasks</h2><ul id="tasks"><li class="dim">Nothing yet. Try “open YouTube”.</li></ul></section>
+</aside>
+<aside id="right">
+  <section class="p"><h2>God's Eye</h2><div id="gbtn"><button data-t="show flights over Delhi">Flights over Delhi</button><button data-t="show ships near Mumbai">Ships near Mumbai</button><button data-t="show earthquakes">Earthquakes</button><button data-t="show satellites">Satellites</button><button data-t="pilot's view over Delhi">Pilot's view</button></div><button id="gclose" hidden>Close the globe</button></section>
+  <section class="p"><h2>Hand control</h2><p id="hstate">The camera is off.</p><canvas id="hdraw" width="240" height="150" hidden aria-hidden="true"></canvas><div class="two"><button data-s="hand_mouse">Mouse</button><button data-s="hand_globe">Globe</button><button data-s="hand_off">Off</button></div></section>
+</aside>
+<main><p id="ear" role="status"></p><p id="you" aria-live="polite"></p><p id="him" aria-live="polite">At your service.</p><p id="info" aria-live="polite"></p>
+<div id="need" hidden><p id="needt"></p><button id="needb" type="button">Allow</button></div>
+<div id="ask" hidden><button id="yes">Approve</button><button id="no">No</button></div>
+<form id="tell"><button type="button" id="mic">Listen</button><input id="text" autocomplete="off" aria-label="Type a command" placeholder="Or type here: open YouTube"><button type="submit" id="send">Send</button><button type="button" id="stop">Stop</button><button type="button" id="gear">Settings</button></form></main>
+<dialog id="set"><form method="dialog" id="sheet">
+<div class="top"><h2>Settings</h2><button value="close">Close</button></div>
+<div class="s" id="s-allow"><h3>1. Let Jarvis work</h3><p>He needs to see the screen and use the mouse and keyboard. Private windows, such as banking and password pages, stay hidden from the AI.</p><button type="button" id="allow">Allow</button></div>
+<div class="s"><h3>2. Gemini key</h3><p id="gk"></p><div class="line"><input id="gkey" type="password" autocomplete="off" placeholder="Paste your Gemini key"><button type="button" id="gsave">Save</button><button type="button" id="gget">Get a key</button></div><p class="dim">With a free key, Google may use what you say and show. Do not open client files in Gemini mode.</p></div>
+<div class="s"><h3>3. Jarvis's voice</h3><label>Voice <select id="ve"><option value="auto">Fish, and Deep if Fish is not there</option><option value="deep">Deep (on this laptop)</option><option value="gemini">Gemini's own voice (fastest)</option></select></label>
+<p id="fk"></p><div class="line"><input id="fkey" type="password" autocomplete="off" placeholder="Paste your Fish key"><button type="button" id="fsave">Save</button><button type="button" id="fget">Open Fish</button></div>
+<label>My Fish voice <select id="fv"><option value="">None chosen</option></select></label><p class="dim">On fish.audio, choose Voice Design and describe a calm, deep British butler of about 45. Save it, then choose it here. Only voices you made yourself are listed.</p>
+<button type="button" id="hear">Hear him</button> <label class="c"><input type="checkbox" id="speak"> Speak the answers</label></div>
+<div class="s"><h3>4. Model on this laptop</h3><label>Program <select id="lp"><option value="lmstudio">LM Studio</option><option value="ollama">Ollama</option></select></label><label>Model <select id="lm"><option value="">The one that is loaded</option></select></label><p id="lms" class="dim"></p></div>
+<div class="s"><h3>5. About you</h3><label>He calls you <input id="cm" maxlength="30"></label><label>Your city (for the weather) <input id="city" maxlength="60"></label><label class="c"><input type="checkbox" id="las"> Listen as soon as Jarvis opens</label><label class="c"><input type="checkbox" id="wakeon"> Wait for “Hey Jarvis”. Until then, nothing I say goes to Google</label><label class="c"><input type="checkbox" id="wake"> On this laptop's model: act only when I say “Jarvis”</label>
+<label>What he remembers <textarea id="memt" rows="3"></textarea></label><button type="button" id="msave">Save</button></div>
+<div class="s"><h3>Other AI accounts</h3><p class="dim">Not needed. A model picked here does the long jobs, and Gemini still listens.</p><div id="prov"></div></div>
+<div class="s"><button type="button" id="quit">Close Jarvis completely</button></div>
+</form></dialog>
+<div id="camhold"></div>
+<script src="jarvis.js"></script></body></html>

@@ -1,0 +1,53 @@
+JARVIS 1.4 - SHORT GUIDE
+
+1. FIRST START
+   Press Allow on the main screen, once. He may then see the screen and use the mouse and keyboard.
+   - Add your Gemini key.
+   - Until you add a Fish key, he speaks with the Deep voice on this laptop.
+
+2. HIS FISH VOICE
+   - On fish.audio, sign in and open Voice Design.
+   - Paste this description:
+     A calm British butler, male, about 45. Deep, smooth and precise. Polite, dry humour, medium pace, clear studio sound.
+   - Save the voice you like. Make an API key there.
+   - In Jarvis: Settings, paste the key, then choose your voice. Press Hear him.
+   Use only a voice you designed, not a copy of an actor's voice.
+
+3. TALK TO HIM
+   Say "Hey Jarvis", then speak. Until you say it, your voice stays on this laptop. After a quiet minute he waits for his name again.
+   You can also press Listen, or Ctrl+Alt+J, or type.
+     "Open YouTube and search for old Kishore Kumar songs"      "Open Gmail"
+     "Scroll down"   "Close this tab"   "Open Notepad and write a shopping list"
+     "Volume 30"   "Next song"   "What is the weather"   "Remind me in 20 minutes to call Mohan"
+     "Note that the hearing is on Monday"   "Good morning"   "Stop talking"
+
+4. THE GLOBE
+   Run SETUP_GODS_EYE once. Then say "Show flights over Delhi", "Show ships near Mumbai", "Show earthquakes", "Close the globe".
+   For a place: "Aerial view of Delhi", "Show India Gate on the map". Then "zoom in", "zoom out", "left", "right".
+   "Pilot's view over Delhi", or "pilot's view of flight 6E 2114": the view forward from a real plane, drawn from its live position.
+   The pictures are real satellite photos from above. There is no street view.
+
+5. HAND CONTROL
+   Say "hand control" for the mouse, "hand control globe" for the globe, "camera off" to stop.
+   Sit about an arm's length from the camera, in good light, with your palm towards the screen.
+   MOUSE   Move your hand: the pointer moves.
+           You can point with one finger or keep the hand open.
+           Touch thumb and first finger: click. Two quick touches: double click. Keep them together and move: drag.
+           Touch thumb and middle finger: right click.
+           Raise only two fingers, then move them up or down: scroll.
+           Make a fist: the pointer rests.
+   GLOBE   Close your fist and move it: the globe turns. Open the hand: it lets go.
+           Raise two fingers, then move up or down: zoom in or out.
+   The panel shows the lines of your hand, so you know he sees it. The camera picture is not shown, not saved and does not leave the laptop. The camera light on the laptop stays on while it works.
+   Do not close the Jarvis window while you use it. You may minimise it.
+
+6. NO INTERNET, OR PRIVATE WORK
+   Load a model in LM Studio and start its server. Say "Go local". Say "Use Gemini" to go back.
+
+7. STOP HIM
+   Say "stop", press the Stop button, or press Esc twice.
+
+BE CAREFUL
+   While he listens in Gemini mode, the microphone is live. Press Rest on the small ball, or Stop, before private talk.
+   In Gemini mode your voice and screen go to Google. In the free plan Google may use them. Keep client files closed, or go local.
+   He asks before he sends, deletes, pays or submits. Read the question before you say yes.
